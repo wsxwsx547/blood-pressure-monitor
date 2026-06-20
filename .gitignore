@@ -1,0 +1,86 @@
+# ============================================================
+#  医用血压自测系统 .gitignore
+# ============================================================
+
+# ---- Build Artifacts ----
+firmware/build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.dis
+*.lst
+*.d
+
+# ---- Keil / IDE Files ----
+*.uvprojx
+*.uvoptx
+*.uvguix.*
+*.bak
+*.dep
+*.plg
+*.htm
+*.lnp
+*.m51
+JLinkLog.txt
+JLinkLog_*.txt
+EventRecorder.ini
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# ---- Virtual Environment ----
+venv/
+.env/
+env/
+
+# ---- Jupyter / IPython ----
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Analysis Output ----
+analysis/*.png
+analysis/output/
+analysis/results/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ---- Debug / Log Files ----
+*.log
+debug.log
+*.tmp
+*.bak
+
+# ---- Sensitive Files ----
+.env
+*.pem
+*.key
+credentials.*
+
+# ---- Temporary Files ----
+temp/
+tmp/
+*.temp
